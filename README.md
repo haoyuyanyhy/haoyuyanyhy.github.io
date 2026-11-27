@@ -66,3 +66,9 @@ cd D:\Game_Creation
 
 - Music: `assets/media/*.m4a`, compressed from the WAV renders (AAC 192 kbps, 1 dB headroom).
 - Videos: hosted on YouTube and embedded with `youtube-nocookie.com`. They're too large for GitHub (100 MB per-file limit).
+
+## Search (Google Search Console)
+
+The site is verified in Google Search Console via `google0b9358a105c447fb.html`.
+**Don't delete or rename that file**, or the verification is lost.
+`sitemap.xml` lists the pages; add any new page to it and update `lastmod`.
